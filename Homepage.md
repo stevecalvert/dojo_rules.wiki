@@ -13,7 +13,7 @@ This is very [useful](http://bl.ocks.org/mbostock/4060366)
 
 Here's an example:
 
-```c++
+```
 function test() {
   console.log("notice the blank line before this function?");
 }

@@ -5,3 +5,8 @@ Welcome to the dojo_rules wiki!
 `Does this end up being command line style?`
 
 This is very [useful](http://bl.ocks.org/mbostock/4060366)
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
